@@ -1,11 +1,11 @@
 {
-  "scannedAt": "2026-11-01T18:11:46.557019+00:00",
+  "scannedAt": "2026-12-02T11:26:57.486120+00:00",
   "source": "GitHub & Hugging Face direct scan",
   "profile": "K-12 AI datasets, benchmarks, and models",
   "counts": {
-    "github": 11,
+    "github": 12,
     "huggingface": 52,
-    "total": 63
+    "total": 64
   },
   "resources": [
     {
@@ -22,7 +22,7 @@
       "modality": [],
       "license": "Other",
       "description": "[NeurIPS 2026] A curriculum-aligned knowledge graph, benchmark, and multimodal training dataset for educational LLMs.",
-      "stars": 440,
+      "stars": 499,
       "matchedTerms": [
         "dataset",
         "github",
@@ -30,8 +30,33 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556691+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485887+00:00"
+    },
+    {
+      "id": "github-1424183124",
+      "title": "cn-math-taxonomy",
+      "source": "GitHub",
+      "program": "xiaoyang111222",
+      "resourceType": "Dataset",
+      "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
+      "subjects": [
+        "Math"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "Other",
+      "description": "\u4e2d\u5c0f\u5b66 11 \u5b66\u79d1\u77e5\u8bc6\u56fe\u8c31\u6570\u636e\u96c6\uff08JSON\uff09\uff1a4,234 \u77e5\u8bc6\u70b9\u30016,671 \u6761\u5148\u4fee\u5173\u7cfb\u300117,104 \u9053\u9898\uff1b\u5bf9\u9f50\u56fd\u5bb6\u8bfe\u7a0b\u6807\u51c6\u4e0e\u4eba\u6559\u7248/\u7edf\u7f16\u7248\u6559\u6750\uff0c\u542b\u6caa\u6559\u7248\u7b49\u7248\u672c\u6620\u5c04\u3002CC BY-NC 4.0\u3002",
+      "stars": 9801,
+      "matchedTerms": [
+        "dataset",
+        "github",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "github_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485903+00:00"
     },
     {
       "id": "github-1295650615",
@@ -47,7 +72,7 @@
       "modality": [],
       "license": "MIT License",
       "description": "A BNCC como dados abertos e verificados: 1.721 aprendizagens em JSON, SQLite e CSV, com proveni\u00eancia por registro e pipeline de extra\u00e7\u00e3o reprodut\u00edvel.",
-      "stars": 24,
+      "stars": 26,
       "matchedTerms": [
         "dataset",
         "github",
@@ -55,8 +80,8 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556713+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485908+00:00"
     },
     {
       "id": "github-1295749706",
@@ -80,8 +105,8 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556720+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485912+00:00"
     },
     {
       "id": "github-1078413905",
@@ -97,7 +122,7 @@
       "modality": [],
       "license": "MIT License",
       "description": "\ud83c\udf1f A curated collection of free, high quality AI tools \ud83e\udd16, APIs \ud83d\udd17, datasets \ud83d\udcca, and learning resources \ud83d\udcda covering machine learning \ud83e\udde0, deep learning \ud83e\udde9, generative AI \ud83c\udfa8, NLP \ud83d\udcac, and data science \ud83d\udcc8. Designed",
-      "stars": 981,
+      "stars": 1035,
       "matchedTerms": [
         "dataset",
         "github",
@@ -105,8 +130,8 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556724+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485916+00:00"
     },
     {
       "id": "github-180012411",
@@ -122,7 +147,7 @@
       "modality": [],
       "license": "MIT License",
       "description": "A repository of pretty cool datasets that I collected for network science and machine learning research.",
-      "stars": 657,
+      "stars": 658,
       "matchedTerms": [
         "dataset",
         "github",
@@ -130,8 +155,8 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556729+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485919+00:00"
     },
     {
       "id": "github-661317030",
@@ -147,7 +172,7 @@
       "modality": [],
       "license": "Other",
       "description": "Explore my diverse collection of projects showcasing machine learning, data analysis, and more. Organized by project, each directory contains code, datasets, documentation, and resources. Dive in, to ",
-      "stars": 616,
+      "stars": 619,
       "matchedTerms": [
         "dataset",
         "github",
@@ -155,8 +180,8 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556733+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485923+00:00"
     },
     {
       "id": "github-116198940",
@@ -172,7 +197,7 @@
       "modality": [],
       "license": "Creative Commons Attribution Share Alike 4.0 International",
       "description": "A Span-Extraction Dataset for Chinese Machine Reading Comprehension  (CMRC 2018)",
-      "stars": 458,
+      "stars": 461,
       "matchedTerms": [
         "dataset",
         "github",
@@ -180,8 +205,8 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556738+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485927+00:00"
     },
     {
       "id": "github-189153000",
@@ -197,7 +222,7 @@
       "modality": [],
       "license": "MIT License",
       "description": "Source code and dataset for ACL 2019 paper \"Cognitive Graph for Multi-Hop Reading Comprehension at Scale\"",
-      "stars": 457,
+      "stars": 456,
       "matchedTerms": [
         "dataset",
         "github",
@@ -205,8 +230,8 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556742+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485931+00:00"
     },
     {
       "id": "github-186884348",
@@ -216,8 +241,8 @@
       "resourceType": "Dataset",
       "url": "https://github.com/microsoft/MSMARCO-Passage-Ranking",
       "subjects": [
-        "Assessment",
-        "Reading"
+        "Reading",
+        "Assessment"
       ],
       "gradeBand": "K-12",
       "modality": [],
@@ -231,8 +256,8 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556747+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485934+00:00"
     },
     {
       "id": "github-685175700",
@@ -248,7 +273,7 @@
       "modality": [],
       "license": "Other",
       "description": "Repo for the Belebele dataset, a massively multilingual reading comprehension dataset.",
-      "stars": 342,
+      "stars": 343,
       "matchedTerms": [
         "dataset",
         "github",
@@ -256,8 +281,8 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556751+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485938+00:00"
     },
     {
       "id": "github-89308250",
@@ -273,7 +298,7 @@
       "modality": [],
       "license": "Apache License 2.0",
       "description": "Code for the TriviaQA reading comprehension dataset",
-      "stars": 341,
+      "stars": 340,
       "matchedTerms": [
         "dataset",
         "github",
@@ -281,8 +306,8 @@
       ],
       "fit": 40,
       "addedVia": "github_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556756+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485942+00:00"
     },
     {
       "id": "hf-ruiiw-k-12_education_data",
@@ -298,7 +323,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 43,
+      "downloads": 52,
       "likes": 3,
       "matchedTerms": [
         "dataset",
@@ -307,8 +332,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556760+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485945+00:00"
     },
     {
       "id": "hf-ruiiw-k-12_education_data2",
@@ -324,7 +349,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 42,
+      "downloads": 36,
       "likes": 2,
       "matchedTerms": [
         "dataset",
@@ -333,8 +358,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556764+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485949+00:00"
     },
     {
       "id": "hf-aslawliet-cn-k12",
@@ -350,7 +375,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 387,
+      "downloads": 699,
       "likes": 13,
       "matchedTerms": [
         "dataset",
@@ -359,8 +384,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556769+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485953+00:00"
     },
     {
       "id": "hf-tim-lawson-mlsae-pythia-70m-deduped-x64-k128-dists",
@@ -369,136 +394,6 @@
       "program": "tim-lawson",
       "resourceType": "Dataset",
       "url": "https://huggingface.co/datasets/tim-lawson/mlsae-pythia-70m-deduped-x64-k128-dists",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 17,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556773+00:00"
-    },
-    {
-      "id": "hf-tim-lawson-mlsae-pythia-70m-deduped-x64-k128-examples",
-      "title": "tim-lawson/mlsae-pythia-70m-deduped-x64-k128-examples",
-      "source": "Hugging Face",
-      "program": "tim-lawson",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/tim-lawson/mlsae-pythia-70m-deduped-x64-k128-examples",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 20,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556778+00:00"
-    },
-    {
-      "id": "hf-GenAIJake-k12aifriend",
-      "title": "GenAIJake/k12aifriend",
-      "source": "Hugging Face",
-      "program": "GenAIJake",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/GenAIJake/k12aifriend",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for K-12 Prompt-Response Dataset\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Details\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\nThis dataset is designed for fine-tuning language models on K-12 level p",
-      "downloads": 19,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556782+00:00"
-    },
-    {
-      "id": "hf-tttonyyy-NuminaMath-CoT-cn_k12-20000-old",
-      "title": "tttonyyy/NuminaMath-CoT-cn_k12-20000-old",
-      "source": "Hugging Face",
-      "program": "tttonyyy",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/tttonyyy/NuminaMath-CoT-cn_k12-20000-old",
-      "subjects": [
-        "Math"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\u672c\u6570\u636e\u96c6\u4e3aNuminaMath-CoT\u5728cn_k12\u7c7b\u522b\u4e0b\u524d20000\u6761\u6570\u636e\u4e2d\u8fdb\u884c\u7684\u957fCoT\u6587\u672c\u751f\u6210\u5c1d\u8bd5\u3002\n\u91cc\u9762\u6709\u4e24\u4e2a\u6570\u636e\u6587\u4ef6\uff0ccompletion.jsonl\u548cdistilled.jsonl\u3002\n\u5176\u4e2d\uff0ccompletion.jsonl\u662fgemma2-27b-it\u751f\u6210\u7684\u6570\u636e\uff0c\u56e0\u4e3agemma2-27b-it\u6700\u540e\u5f97\u5230\u7684\u7ed3\u679c\u53ef\u80fd\u63d0\u53d6\u4e0d\u51fa\\boxed{}\u91cc\u9762\u7684\u5185\u5bb9\u7b49\u56e0\u7d20\uff0c\u6240\u4ee5\u6700\u540e\u751f\u6210\u4e86\u7ea618.6k\u7684\u6570\u636e\u3002\n",
-      "downloads": 58,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556786+00:00"
-    },
-    {
-      "id": "hf-tttonyyy-NMC-cn_k12-20k-r1_32b_distilled",
-      "title": "tttonyyy/NMC-cn_k12-20k-r1_32b_distilled",
-      "source": "Hugging Face",
-      "program": "tttonyyy",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/tttonyyy/NMC-cn_k12-20k-r1_32b_distilled",
-      "subjects": [
-        "Math"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\u672c\u6570\u636e\u96c6\u6570\u636e\u6765\u6e90\u4e3aNuminaMath-CoT\u6570\u636e\u96c6\u7684cn_k12\u6570\u636e\u3002\u6211\u4eec\u4ece\u8fd9\u91cc\u9762\u63d0\u53d6\u4e8620000\u6761\u95ee\u9898\uff0c\u5e76\u4f7f\u7528DeepSeek-R1-Distill-Qwen-32B\u6a21\u578b\u8fdb\u884c\u4e86\u56de\u7b54\u3002\ndistilled_s0_e20000.jsonl\u5305\u542b\u8fd9\u4e2a\u6570\u636e\u96c6\u7684\u6570\u636e\uff0c\u4e0b\u9762\u4ecb\u7ecd\u6570\u636e\u6807\u7b7e\uff1a\n\nidx\uff1a\u7d22\u5f15\u53f7\uff080~19999\uff09\nquestion\uff1a\u539f\u6570\u636e\u96c6\u4e2d\u7684problem\u6807\u7b7e\uff0c\u662f\u4e00\u4e2a\u53ef\u80fd\u5305\u542b\u591a\u4e2a\u5b50\u95ee\u9898\u7684\u6570\u5b66\u95ee\u9898",
-      "downloads": 38,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556790+00:00"
-    },
-    {
-      "id": "hf-sert121-adult_dataset_age_workclass_education",
-      "title": "sert121/adult_dataset_age_workclass_education",
-      "source": "Hugging Face",
-      "program": "sert121",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/sert121/adult_dataset_age_workclass_education",
       "subjects": [
         "General"
       ],
@@ -515,8 +410,138 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556795+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485956+00:00"
+    },
+    {
+      "id": "hf-tim-lawson-mlsae-pythia-70m-deduped-x64-k128-examples",
+      "title": "tim-lawson/mlsae-pythia-70m-deduped-x64-k128-examples",
+      "source": "Hugging Face",
+      "program": "tim-lawson",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/tim-lawson/mlsae-pythia-70m-deduped-x64-k128-examples",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 29,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485960+00:00"
+    },
+    {
+      "id": "hf-GenAIJake-k12aifriend",
+      "title": "GenAIJake/k12aifriend",
+      "source": "Hugging Face",
+      "program": "GenAIJake",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/GenAIJake/k12aifriend",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for K-12 Prompt-Response Dataset\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Details\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\nThis dataset is designed for fine-tuning language models on K-12 level p",
+      "downloads": 28,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485964+00:00"
+    },
+    {
+      "id": "hf-tttonyyy-NuminaMath-CoT-cn_k12-20000-old",
+      "title": "tttonyyy/NuminaMath-CoT-cn_k12-20000-old",
+      "source": "Hugging Face",
+      "program": "tttonyyy",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/tttonyyy/NuminaMath-CoT-cn_k12-20000-old",
+      "subjects": [
+        "Math"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\u672c\u6570\u636e\u96c6\u4e3aNuminaMath-CoT\u5728cn_k12\u7c7b\u522b\u4e0b\u524d20000\u6761\u6570\u636e\u4e2d\u8fdb\u884c\u7684\u957fCoT\u6587\u672c\u751f\u6210\u5c1d\u8bd5\u3002\n\u91cc\u9762\u6709\u4e24\u4e2a\u6570\u636e\u6587\u4ef6\uff0ccompletion.jsonl\u548cdistilled.jsonl\u3002\n\u5176\u4e2d\uff0ccompletion.jsonl\u662fgemma2-27b-it\u751f\u6210\u7684\u6570\u636e\uff0c\u56e0\u4e3agemma2-27b-it\u6700\u540e\u5f97\u5230\u7684\u7ed3\u679c\u53ef\u80fd\u63d0\u53d6\u4e0d\u51fa\\boxed{}\u91cc\u9762\u7684\u5185\u5bb9\u7b49\u56e0\u7d20\uff0c\u6240\u4ee5\u6700\u540e\u751f\u6210\u4e86\u7ea618.6k\u7684\u6570\u636e\u3002\n",
+      "downloads": 45,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485967+00:00"
+    },
+    {
+      "id": "hf-tttonyyy-NMC-cn_k12-20k-r1_32b_distilled",
+      "title": "tttonyyy/NMC-cn_k12-20k-r1_32b_distilled",
+      "source": "Hugging Face",
+      "program": "tttonyyy",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/tttonyyy/NMC-cn_k12-20k-r1_32b_distilled",
+      "subjects": [
+        "Math"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\u672c\u6570\u636e\u96c6\u6570\u636e\u6765\u6e90\u4e3aNuminaMath-CoT\u6570\u636e\u96c6\u7684cn_k12\u6570\u636e\u3002\u6211\u4eec\u4ece\u8fd9\u91cc\u9762\u63d0\u53d6\u4e8620000\u6761\u95ee\u9898\uff0c\u5e76\u4f7f\u7528DeepSeek-R1-Distill-Qwen-32B\u6a21\u578b\u8fdb\u884c\u4e86\u56de\u7b54\u3002\ndistilled_s0_e20000.jsonl\u5305\u542b\u8fd9\u4e2a\u6570\u636e\u96c6\u7684\u6570\u636e\uff0c\u4e0b\u9762\u4ecb\u7ecd\u6570\u636e\u6807\u7b7e\uff1a\n\nidx\uff1a\u7d22\u5f15\u53f7\uff080~19999\uff09\nquestion\uff1a\u539f\u6570\u636e\u96c6\u4e2d\u7684problem\u6807\u7b7e\uff0c\u662f\u4e00\u4e2a\u53ef\u80fd\u5305\u542b\u591a\u4e2a\u5b50\u95ee\u9898\u7684\u6570\u5b66\u95ee\u9898",
+      "downloads": 156,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485971+00:00"
+    },
+    {
+      "id": "hf-sert121-adult_dataset_age_workclass_education",
+      "title": "sert121/adult_dataset_age_workclass_education",
+      "source": "Hugging Face",
+      "program": "sert121",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/sert121/adult_dataset_age_workclass_education",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 12,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485975+00:00"
     },
     {
       "id": "hf-sert121-adult_dataset_age_workclass_education_marital-status",
@@ -541,8 +566,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556799+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485978+00:00"
     },
     {
       "id": "hf-sert121-adult_dataset_age_workclass_education_marital-status_occupation",
@@ -558,7 +583,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 12,
+      "downloads": 14,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -567,8 +592,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556804+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485982+00:00"
     },
     {
       "id": "hf-sert121-adult_dataset_age_workclass_education_marital-status_occupation_relationship",
@@ -584,7 +609,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 18,
+      "downloads": 10,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -593,8 +618,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556809+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485986+00:00"
     },
     {
       "id": "hf-sert121-adult_dataset_age_workclass_education_marital-status_occupation_relationship_race",
@@ -610,7 +635,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 13,
+      "downloads": 14,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -619,8 +644,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556813+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485989+00:00"
     },
     {
       "id": "hf-sert121-adult_dataset_age_workclass_education_marital-status_occupation_relationship_race_sex",
@@ -636,7 +661,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 11,
+      "downloads": 19,
       "likes": 1,
       "matchedTerms": [
         "dataset",
@@ -645,8 +670,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556817+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485993+00:00"
     },
     {
       "id": "hf-sert121-adult_dataset_age_workclass_education_marital__status",
@@ -662,188 +687,6 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 12,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556822+00:00"
-    },
-    {
-      "id": "hf-sert121-adult_dataset_age_workclass_education_marital__status_occupation",
-      "title": "sert121/adult_dataset_age_workclass_education_marital__status_occupation",
-      "source": "Hugging Face",
-      "program": "sert121",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/sert121/adult_dataset_age_workclass_education_marital__status_occupation",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 12,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556826+00:00"
-    },
-    {
-      "id": "hf-sert121-adult_dataset_age_workclass_education_marital__status_occupation_relationship",
-      "title": "sert121/adult_dataset_age_workclass_education_marital__status_occupation_relationship",
-      "source": "Hugging Face",
-      "program": "sert121",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/sert121/adult_dataset_age_workclass_education_marital__status_occupation_relationship",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 11,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556830+00:00"
-    },
-    {
-      "id": "hf-electricsheepafrica-africa-synth-education-student-learning-assessment-africa-all",
-      "title": "electricsheepafrica/africa-synth-education-student-learning-assessment-africa-all",
-      "source": "Hugging Face",
-      "program": "electricsheepafrica",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/electricsheepafrica/africa-synth-education-student-learning-assessment-africa-all",
-      "subjects": [
-        "Assessment"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tAfrica Synth Education Student Learning Assessment Africa All | Africa (World Bank)\n\t\n\nSize category: 10K<n<100K - Formats: csv - Sector: education - Engineered by Electric Sheep Africa\n\n\n",
-      "downloads": 41,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556835+00:00"
-    },
-    {
-      "id": "hf-jason1966-adilshamim8_student-performance-and-learning-style",
-      "title": "jason1966/adilshamim8_student-performance-and-learning-style",
-      "source": "Hugging Face",
-      "program": "jason1966",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/jason1966/adilshamim8_student-performance-and-learning-style",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tStudent Performance and Learning Behavior Dataset\n\t\n\nStudent demographics, study habits, engagement, and academic performance\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Info\n\t\n\n\nSource: Kaggle\nOriginal Size: 0.0",
-      "downloads": 18,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556839+00:00"
-    },
-    {
-      "id": "hf-electricsheepasia-asia-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
-      "title": "electricsheepasia/asia-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
-      "source": "Hugging Face",
-      "program": "electricsheepasia",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/electricsheepasia/asia-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tNational Average Learning Outcomes Vs Government Expenditure Per Primary Student | Asia (Our World in Data)\n\t\n\n\ud83c\udf0f 434 observations \u00b7 45 Asia countries \u00b7 1997\u20132023 \u00b7 Repackaged by Electric S",
-      "downloads": 5,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556843+00:00"
-    },
-    {
-      "id": "hf-electricsheepeurope-europe-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
-      "title": "electricsheepeurope/europe-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
-      "source": "Hugging Face",
-      "program": "electricsheepeurope",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/electricsheepeurope/europe-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tNational Average Learning Outcomes Vs Government Expenditure Per Primary Student | Europe (Our World in Data)\n\t\n\n\ud83c\uddea\ud83c\uddfa 646 observations \u00b7 40 Europe countries \u00b7 1997\u20132023 \u00b7 Repackaged by Elect",
-      "downloads": 11,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556848+00:00"
-    },
-    {
-      "id": "hf-electricsheepafrica-africa-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
-      "title": "electricsheepafrica/africa-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
-      "source": "Hugging Face",
-      "program": "electricsheepafrica",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/electricsheepafrica/africa-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tNational Average Learning Outcomes Vs Government Expenditure Per Primary Student | Africa (Our World in Data) | Africa (Electric Sheep Africa metadata inventory)\n\t\n\nSize category: n<1K - F",
       "downloads": 15,
       "likes": 0,
       "matchedTerms": [
@@ -853,380 +696,16 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556852+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.485996+00:00"
     },
     {
-      "id": "hf-microsoft-orca-math-word-problems-200k",
-      "title": "microsoft/orca-math-word-problems-200k",
+      "id": "hf-sert121-adult_dataset_age_workclass_education_marital__status_occupation",
+      "title": "sert121/adult_dataset_age_workclass_education_marital__status_occupation",
       "source": "Hugging Face",
-      "program": "microsoft",
+      "program": "sert121",
       "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/microsoft/orca-math-word-problems-200k",
-      "subjects": [
-        "Math"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card\n\t\n\n\n\nThis dataset contains ~200K grade school math word problems. All the answers in this dataset is generated using Azure GPT4-Turbo. Please refer to Orca-Math: Unlocking the",
-      "downloads": 39200,
-      "likes": 517,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556856+00:00"
-    },
-    {
-      "id": "hf-HarshaniMadhushaniBandara-llma_math_word_problem",
-      "title": "HarshaniMadhushaniBandara/llma_math_word_problem",
-      "source": "Hugging Face",
-      "program": "HarshaniMadhushaniBandara",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/HarshaniMadhushaniBandara/llma_math_word_problem",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 32,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556861+00:00"
-    },
-    {
-      "id": "hf-HuggingFaceH4-orca-math-word-problems-200k",
-      "title": "HuggingFaceH4/orca-math-word-problems-200k",
-      "source": "Hugging Face",
-      "program": "HuggingFaceH4",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/HuggingFaceH4/orca-math-word-problems-200k",
-      "subjects": [
-        "Math"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for Orca Math Word Problems 200k\n\t\n\nThis is a formatted version of microsoft/orca-math-word-problems-200k to store the conversations in the same format as the OpenAI SDK.\n",
-      "downloads": 141,
-      "likes": 13,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556865+00:00"
-    },
-    {
-      "id": "hf-Sulav-orca-math-word-problems-25k_sharegpt_axolotol",
-      "title": "Sulav/orca-math-word-problems-25k_sharegpt_axolotol",
-      "source": "Hugging Face",
-      "program": "Sulav",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/Sulav/orca-math-word-problems-25k_sharegpt_axolotol",
-      "subjects": [
-        "Math"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for \"orca-math-word-problems-25k_sharegpt_axolotol\"\n\t\n\nMore Information needed\n",
-      "downloads": 23,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556870+00:00"
-    },
-    {
-      "id": "hf-duxx-orca-math-word-problems-tr",
-      "title": "duxx/orca-math-word-problems-tr",
-      "source": "Hugging Face",
-      "program": "duxx",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/duxx/orca-math-word-problems-tr",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 44,
-      "likes": 7,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556874+00:00"
-    },
-    {
-      "id": "hf-juancopi81-orca-math-word-problems-0_10002",
-      "title": "juancopi81/orca-math-word-problems-0_10002",
-      "source": "Hugging Face",
-      "program": "juancopi81",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/juancopi81/orca-math-word-problems-0_10002",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 35,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556878+00:00"
-    },
-    {
-      "id": "hf-juancopi81-orca-math-word-problems-10002_20004",
-      "title": "juancopi81/orca-math-word-problems-10002_20004",
-      "source": "Hugging Face",
-      "program": "juancopi81",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/juancopi81/orca-math-word-problems-10002_20004",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 39,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556883+00:00"
-    },
-    {
-      "id": "hf-juancopi81-orca-math-word-problems-20004_30006",
-      "title": "juancopi81/orca-math-word-problems-20004_30006",
-      "source": "Hugging Face",
-      "program": "juancopi81",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/juancopi81/orca-math-word-problems-20004_30006",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 36,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556887+00:00"
-    },
-    {
-      "id": "hf-juancopi81-orca-math-word-problems-30006_40008",
-      "title": "juancopi81/orca-math-word-problems-30006_40008",
-      "source": "Hugging Face",
-      "program": "juancopi81",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/juancopi81/orca-math-word-problems-30006_40008",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 51,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556892+00:00"
-    },
-    {
-      "id": "hf-juancopi81-orca-math-word-problems-40008_50010",
-      "title": "juancopi81/orca-math-word-problems-40008_50010",
-      "source": "Hugging Face",
-      "program": "juancopi81",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/juancopi81/orca-math-word-problems-40008_50010",
-      "subjects": [
-        "General"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "",
-      "downloads": 27,
-      "likes": 0,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556896+00:00"
-    },
-    {
-      "id": "hf-community-datasets-parsinlu_reading_comprehension",
-      "title": "community-datasets/parsinlu_reading_comprehension",
-      "source": "Hugging Face",
-      "program": "community-datasets",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/community-datasets/parsinlu_reading_comprehension",
-      "subjects": [
-        "Reading"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for PersiNLU (Reading Comprehension)\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nA Persian reading comprehenion task (generating an answer, given a question and a context paragraph). \nT",
-      "downloads": 241,
-      "likes": 10,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556900+00:00"
-    },
-    {
-      "id": "hf-persiannlp-parsinlu_reading_comprehension",
-      "title": "persiannlp/parsinlu_reading_comprehension",
-      "source": "Hugging Face",
-      "program": "persiannlp",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/persiannlp/parsinlu_reading_comprehension",
-      "subjects": [
-        "Reading"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "A Persian reading comprehenion task (generating an answer, given a question and a context paragraph). \nThe questions are mined using Google auto-complete, their answers and the corresponding evidence ",
-      "downloads": 73,
-      "likes": 1,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556905+00:00"
-    },
-    {
-      "id": "hf-jmartin233-reading_comprehension_exercise_dataset",
-      "title": "jmartin233/reading_comprehension_exercise_dataset",
-      "source": "Hugging Face",
-      "program": "jmartin233",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/jmartin233/reading_comprehension_exercise_dataset",
-      "subjects": [
-        "Reading"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for \"reading_comprehension_exercise_dataset\"\n\t\n\nMore Information needed\n",
-      "downloads": 18,
-      "likes": 1,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556909+00:00"
-    },
-    {
-      "id": "hf-jmartin233-reading_comprehension_exercise_dataset_v2",
-      "title": "jmartin233/reading_comprehension_exercise_dataset_v2",
-      "source": "Hugging Face",
-      "program": "jmartin233",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/jmartin233/reading_comprehension_exercise_dataset_v2",
-      "subjects": [
-        "Reading"
-      ],
-      "gradeBand": "K-12",
-      "modality": [],
-      "license": "See repository",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for \"reading_comprehension_exercise_dataset_v2\"\n\t\n\nMore Information needed\n",
-      "downloads": 34,
-      "likes": 2,
-      "matchedTerms": [
-        "dataset",
-        "huggingface",
-        "k-12"
-      ],
-      "fit": 40,
-      "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556913+00:00"
-    },
-    {
-      "id": "hf-MagicHub-domain-reading-comprehension",
-      "title": "MagicHub/domain-reading-comprehension",
-      "source": "Hugging Face",
-      "program": "MagicHub",
-      "resourceType": "Dataset",
-      "url": "https://huggingface.co/datasets/MagicHub/domain-reading-comprehension",
+      "url": "https://huggingface.co/datasets/sert121/adult_dataset_age_workclass_education_marital__status_occupation",
       "subjects": [
         "General"
       ],
@@ -1243,8 +722,554 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556918+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486000+00:00"
+    },
+    {
+      "id": "hf-sert121-adult_dataset_age_workclass_education_marital__status_occupation_relationship",
+      "title": "sert121/adult_dataset_age_workclass_education_marital__status_occupation_relationship",
+      "source": "Hugging Face",
+      "program": "sert121",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/sert121/adult_dataset_age_workclass_education_marital__status_occupation_relationship",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 15,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486004+00:00"
+    },
+    {
+      "id": "hf-electricsheepafrica-africa-synth-education-student-learning-assessment-africa-all",
+      "title": "electricsheepafrica/africa-synth-education-student-learning-assessment-africa-all",
+      "source": "Hugging Face",
+      "program": "electricsheepafrica",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/electricsheepafrica/africa-synth-education-student-learning-assessment-africa-all",
+      "subjects": [
+        "Assessment"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tAfrica Synth Education Student Learning Assessment Africa All | Africa (World Bank)\n\t\n\nSize category: 10K<n<100K - Formats: csv - Sector: education - Engineered by Electric Sheep Africa\n\n\n",
+      "downloads": 25,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486007+00:00"
+    },
+    {
+      "id": "hf-jason1966-adilshamim8_student-performance-and-learning-style",
+      "title": "jason1966/adilshamim8_student-performance-and-learning-style",
+      "source": "Hugging Face",
+      "program": "jason1966",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/jason1966/adilshamim8_student-performance-and-learning-style",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tStudent Performance and Learning Behavior Dataset\n\t\n\nStudent demographics, study habits, engagement, and academic performance\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Info\n\t\n\n\nSource: Kaggle\nOriginal Size: 0.0",
+      "downloads": 17,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486011+00:00"
+    },
+    {
+      "id": "hf-electricsheepasia-asia-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
+      "title": "electricsheepasia/asia-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
+      "source": "Hugging Face",
+      "program": "electricsheepasia",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/electricsheepasia/asia-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tNational Average Learning Outcomes Vs Government Expenditure Per Primary Student | Asia (Our World in Data)\n\t\n\n\ud83c\udf0f 434 observations \u00b7 45 Asia countries \u00b7 1997\u20132023 \u00b7 Repackaged by Electric S",
+      "downloads": 12,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486014+00:00"
+    },
+    {
+      "id": "hf-electricsheepeurope-europe-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
+      "title": "electricsheepeurope/europe-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
+      "source": "Hugging Face",
+      "program": "electricsheepeurope",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/electricsheepeurope/europe-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tNational Average Learning Outcomes Vs Government Expenditure Per Primary Student | Europe (Our World in Data)\n\t\n\n\ud83c\uddea\ud83c\uddfa 646 observations \u00b7 40 Europe countries \u00b7 1997\u20132023 \u00b7 Repackaged by Elect",
+      "downloads": 12,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486017+00:00"
+    },
+    {
+      "id": "hf-electricsheepafrica-africa-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
+      "title": "electricsheepafrica/africa-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
+      "source": "Hugging Face",
+      "program": "electricsheepafrica",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/electricsheepafrica/africa-owid-national-average-learning-outcomes-vs-government-expenditure-per-primary-student",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tNational Average Learning Outcomes Vs Government Expenditure Per Primary Student | Africa (Our World in Data) | Africa (Electric Sheep Africa metadata inventory)\n\t\n\nSize category: n<1K - F",
+      "downloads": 21,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486021+00:00"
+    },
+    {
+      "id": "hf-microsoft-orca-math-word-problems-200k",
+      "title": "microsoft/orca-math-word-problems-200k",
+      "source": "Hugging Face",
+      "program": "microsoft",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/microsoft/orca-math-word-problems-200k",
+      "subjects": [
+        "Math"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card\n\t\n\n\n\nThis dataset contains ~200K grade school math word problems. All the answers in this dataset is generated using Azure GPT4-Turbo. Please refer to Orca-Math: Unlocking the",
+      "downloads": 40298,
+      "likes": 541,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486024+00:00"
+    },
+    {
+      "id": "hf-HarshaniMadhushaniBandara-llma_math_word_problem",
+      "title": "HarshaniMadhushaniBandara/llma_math_word_problem",
+      "source": "Hugging Face",
+      "program": "HarshaniMadhushaniBandara",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/HarshaniMadhushaniBandara/llma_math_word_problem",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 88,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486027+00:00"
+    },
+    {
+      "id": "hf-HuggingFaceH4-orca-math-word-problems-200k",
+      "title": "HuggingFaceH4/orca-math-word-problems-200k",
+      "source": "Hugging Face",
+      "program": "HuggingFaceH4",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/orca-math-word-problems-200k",
+      "subjects": [
+        "Math"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for Orca Math Word Problems 200k\n\t\n\nThis is a formatted version of microsoft/orca-math-word-problems-200k to store the conversations in the same format as the OpenAI SDK.\n",
+      "downloads": 329,
+      "likes": 13,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486030+00:00"
+    },
+    {
+      "id": "hf-Sulav-orca-math-word-problems-25k_sharegpt_axolotol",
+      "title": "Sulav/orca-math-word-problems-25k_sharegpt_axolotol",
+      "source": "Hugging Face",
+      "program": "Sulav",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/Sulav/orca-math-word-problems-25k_sharegpt_axolotol",
+      "subjects": [
+        "Math"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for \"orca-math-word-problems-25k_sharegpt_axolotol\"\n\t\n\nMore Information needed\n",
+      "downloads": 44,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486034+00:00"
+    },
+    {
+      "id": "hf-duxx-orca-math-word-problems-tr",
+      "title": "duxx/orca-math-word-problems-tr",
+      "source": "Hugging Face",
+      "program": "duxx",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/duxx/orca-math-word-problems-tr",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 103,
+      "likes": 7,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486037+00:00"
+    },
+    {
+      "id": "hf-juancopi81-orca-math-word-problems-0_10002",
+      "title": "juancopi81/orca-math-word-problems-0_10002",
+      "source": "Hugging Face",
+      "program": "juancopi81",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/juancopi81/orca-math-word-problems-0_10002",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 46,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486040+00:00"
+    },
+    {
+      "id": "hf-juancopi81-orca-math-word-problems-10002_20004",
+      "title": "juancopi81/orca-math-word-problems-10002_20004",
+      "source": "Hugging Face",
+      "program": "juancopi81",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/juancopi81/orca-math-word-problems-10002_20004",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 47,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486043+00:00"
+    },
+    {
+      "id": "hf-juancopi81-orca-math-word-problems-20004_30006",
+      "title": "juancopi81/orca-math-word-problems-20004_30006",
+      "source": "Hugging Face",
+      "program": "juancopi81",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/juancopi81/orca-math-word-problems-20004_30006",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 33,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486047+00:00"
+    },
+    {
+      "id": "hf-juancopi81-orca-math-word-problems-30006_40008",
+      "title": "juancopi81/orca-math-word-problems-30006_40008",
+      "source": "Hugging Face",
+      "program": "juancopi81",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/juancopi81/orca-math-word-problems-30006_40008",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 62,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486050+00:00"
+    },
+    {
+      "id": "hf-juancopi81-orca-math-word-problems-40008_50010",
+      "title": "juancopi81/orca-math-word-problems-40008_50010",
+      "source": "Hugging Face",
+      "program": "juancopi81",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/juancopi81/orca-math-word-problems-40008_50010",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 46,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486053+00:00"
+    },
+    {
+      "id": "hf-community-datasets-parsinlu_reading_comprehension",
+      "title": "community-datasets/parsinlu_reading_comprehension",
+      "source": "Hugging Face",
+      "program": "community-datasets",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/community-datasets/parsinlu_reading_comprehension",
+      "subjects": [
+        "Reading"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for PersiNLU (Reading Comprehension)\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nA Persian reading comprehenion task (generating an answer, given a question and a context paragraph). \nT",
+      "downloads": 195,
+      "likes": 10,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486056+00:00"
+    },
+    {
+      "id": "hf-persiannlp-parsinlu_reading_comprehension",
+      "title": "persiannlp/parsinlu_reading_comprehension",
+      "source": "Hugging Face",
+      "program": "persiannlp",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/persiannlp/parsinlu_reading_comprehension",
+      "subjects": [
+        "Reading"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "A Persian reading comprehenion task (generating an answer, given a question and a context paragraph). \nThe questions are mined using Google auto-complete, their answers and the corresponding evidence ",
+      "downloads": 45,
+      "likes": 1,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486060+00:00"
+    },
+    {
+      "id": "hf-jmartin233-reading_comprehension_exercise_dataset",
+      "title": "jmartin233/reading_comprehension_exercise_dataset",
+      "source": "Hugging Face",
+      "program": "jmartin233",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/jmartin233/reading_comprehension_exercise_dataset",
+      "subjects": [
+        "Reading"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for \"reading_comprehension_exercise_dataset\"\n\t\n\nMore Information needed\n",
+      "downloads": 14,
+      "likes": 1,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486063+00:00"
+    },
+    {
+      "id": "hf-jmartin233-reading_comprehension_exercise_dataset_v2",
+      "title": "jmartin233/reading_comprehension_exercise_dataset_v2",
+      "source": "Hugging Face",
+      "program": "jmartin233",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/jmartin233/reading_comprehension_exercise_dataset_v2",
+      "subjects": [
+        "Reading"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for \"reading_comprehension_exercise_dataset_v2\"\n\t\n\nMore Information needed\n",
+      "downloads": 14,
+      "likes": 2,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486066+00:00"
+    },
+    {
+      "id": "hf-MagicHub-domain-reading-comprehension",
+      "title": "MagicHub/domain-reading-comprehension",
+      "source": "Hugging Face",
+      "program": "MagicHub",
+      "resourceType": "Dataset",
+      "url": "https://huggingface.co/datasets/MagicHub/domain-reading-comprehension",
+      "subjects": [
+        "General"
+      ],
+      "gradeBand": "K-12",
+      "modality": [],
+      "license": "See repository",
+      "description": "",
+      "downloads": 19,
+      "likes": 0,
+      "matchedTerms": [
+        "dataset",
+        "huggingface",
+        "k-12"
+      ],
+      "fit": 40,
+      "addedVia": "huggingface_scan",
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486069+00:00"
     },
     {
       "id": "hf-DandinPower-chinese-reading-comprehension",
@@ -1260,7 +1285,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 645,
+      "downloads": 110,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1269,8 +1294,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556922+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486073+00:00"
     },
     {
       "id": "hf-NYCU-312555007-ZH-TW_Reading_Comprehension_Test_for_LLMs",
@@ -1286,7 +1311,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 12,
+      "downloads": 8,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1295,8 +1320,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556926+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486076+00:00"
     },
     {
       "id": "hf-nlplabtdtu-law-reading-comprehension-qa",
@@ -1312,7 +1337,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 1,
+      "downloads": 26,
       "likes": 1,
       "matchedTerms": [
         "dataset",
@@ -1321,8 +1346,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556931+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486079+00:00"
     },
     {
       "id": "hf-ShynBui-Vietnamese_Reading_Comprehension_Dataset",
@@ -1338,7 +1363,7 @@
       "modality": [],
       "license": "See repository",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Describe\n\t\n\n\n\nThis dataset is collected from internet sources, SQuAD dataset, wiki, etc. It has been translated into Vietnamese using \"google translate\" and word segmented using Vn",
-      "downloads": 46,
+      "downloads": 68,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1347,8 +1372,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556935+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486082+00:00"
     },
     {
       "id": "hf-ParsBench-parsinlu-reading-comprehension-alpaca-style",
@@ -1364,7 +1389,7 @@
       "modality": [],
       "license": "See repository",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tParsiNLU Reading Comprehension in Alpaca Style\n\t\n\nThis dataset is an Alpaca-style and instruction-included version of the ParsiNLU original dataset.\n",
-      "downloads": 8,
+      "downloads": 13,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1373,8 +1398,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556939+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486086+00:00"
     },
     {
       "id": "hf-Shoryai-science_reasoning_dataset",
@@ -1390,7 +1415,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 33,
+      "downloads": 161,
       "likes": 1,
       "matchedTerms": [
         "dataset",
@@ -1399,8 +1424,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556944+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486089+00:00"
     },
     {
       "id": "hf-dvilasuero-natural-science-reasoning",
@@ -1410,14 +1435,14 @@
       "resourceType": "Dataset",
       "url": "https://huggingface.co/datasets/dvilasuero/natural-science-reasoning",
       "subjects": [
-        "Math",
-        "Science"
+        "Science",
+        "Math"
       ],
       "gradeBand": "K-12",
       "modality": [],
       "license": "See repository",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tNatural Sciences Reasoning: the \"smolest\" reasoning dataset\n\t\n\nA smol-scale open dataset for reasoning tasks using Hugging Face Inference Endpoints. While intentionally limited in scale, t",
-      "downloads": 1101,
+      "downloads": 1268,
       "likes": 40,
       "matchedTerms": [
         "dataset",
@@ -1426,8 +1451,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556948+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486092+00:00"
     },
     {
       "id": "hf-DataoceanAI-University-level_Mathematics_Physics_Chemistry_Computer_Science_Reasoning_Corpus",
@@ -1437,14 +1462,14 @@
       "resourceType": "Dataset",
       "url": "https://huggingface.co/datasets/DataoceanAI/University-level_Mathematics_Physics_Chemistry_Computer_Science_Reasoning_Corpus",
       "subjects": [
-        "Math",
-        "Science"
+        "Science",
+        "Math"
       ],
       "gradeBand": "K-12",
       "modality": [],
       "license": "See repository",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tTitle\n\t\n\nUniversity-level Mathematics, Physics, Chemistry, Computer Science Reasoning Corpus\n\n\t\n\t\t\n\t\n\t\n\t\tSize\n\t\n\n200,000+ text+ multimodal university-level problems, each with step-by-step",
-      "downloads": 520,
+      "downloads": 1578,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1453,8 +1478,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556952+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486096+00:00"
     },
     {
       "id": "hf-II-Vietnam-Science-Reasoning-Nvidia",
@@ -1470,7 +1495,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 34,
+      "downloads": 129,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1479,8 +1504,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556956+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486099+00:00"
     },
     {
       "id": "hf-reasoning-proj-science_questions",
@@ -1496,7 +1521,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 358,
+      "downloads": 363,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1505,8 +1530,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556992+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486102+00:00"
     },
     {
       "id": "hf-reasoning-proj-science_traces_original_DeepSeek-R1-Distill-Qwen-32B",
@@ -1522,7 +1547,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 466,
+      "downloads": 444,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1531,8 +1556,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.556999+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486105+00:00"
     },
     {
       "id": "hf-reasoning-proj-science_traces_original_Llama-3.1-Nemotron-Nano-8B-v1",
@@ -1548,7 +1573,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 33,
+      "downloads": 37,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1557,8 +1582,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.557004+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486109+00:00"
     },
     {
       "id": "hf-reasoning-proj-science_traces_original_DeepSeek-R1-Distill-Qwen-14B",
@@ -1574,7 +1599,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 52,
+      "downloads": 68,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1583,8 +1608,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.557008+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486112+00:00"
     },
     {
       "id": "hf-reasoning-proj-science_traces_original_DeepSeek-R1-Distill-Qwen-1.5B",
@@ -1600,7 +1625,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 48,
+      "downloads": 69,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1609,8 +1634,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.557013+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486115+00:00"
     },
     {
       "id": "hf-reasoning-proj-science_traces_original_DeepSeek-R1-Distill-Qwen-7B",
@@ -1626,7 +1651,7 @@
       "modality": [],
       "license": "See repository",
       "description": "",
-      "downloads": 26,
+      "downloads": 60,
       "likes": 0,
       "matchedTerms": [
         "dataset",
@@ -1635,8 +1660,8 @@
       ],
       "fit": 40,
       "addedVia": "huggingface_scan",
-      "discovery_date": "2026-11-01",
-      "discovery_time": "2026-11-01T18:11:46.557017+00:00"
+      "discovery_date": "2026-12-02",
+      "discovery_time": "2026-12-02T11:26:57.486118+00:00"
     }
   ]
 }

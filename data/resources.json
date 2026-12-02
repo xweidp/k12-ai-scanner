@@ -1,35 +1,33 @@
 {
-  "scannedAt": "2026-11-01T18:11:42.608055Z",
+  "scannedAt": "2026-12-02T11:26:48.995170Z",
   "source": "K-12 AI resource watchlist (monitor sources)",
   "profile": "K-12 AI datasets, benchmarks, and models",
   "counts": {
     "total": 1,
-    "datasets": 1,
+    "datasets": 0,
     "benchmarks": 0,
     "models": 0,
-    "competitions": 0
+    "competitions": 1
   },
   "resources": [
     {
-      "id": "monitor-ieee-dataport---education-datasets-18",
-      "title": "Student Placement Prediction and Career Readiness Dataset for Personalized Career Guidance",
-      "source": "IEEE Dataport - Education Datasets",
-      "program": "IEEE Dataport - Education Datasets",
-      "sourceType": "IEEE research data platform",
-      "resourceType": "Dataset",
-      "url": "https://ieee-dataport.org/documents/student-placement-prediction-and-career-readiness-dataset-personalized-career-guidance",
+      "id": "monitor-drivendata-competitions-11",
+      "title": "Where the Wild Features Are",
+      "source": "DrivenData Competitions",
+      "program": "DrivenData Competitions",
+      "sourceType": "Competition / benchmark",
+      "resourceType": "Competition",
+      "url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
       "subjects": [],
       "gradeBand": "K-12",
       "modality": [],
       "license": "See source",
-      "description": "IEEE research data platform lead from IEEE Dataport - Education Datasets.",
+      "description": "Competition / benchmark lead from DrivenData Competitions.",
       "addedVia": "monitor",
       "matchedTerms": [
-        "dataset",
-        "student",
-        "education"
+        "benchmark"
       ],
-      "fit": 37
+      "fit": 31
     }
   ]
 }
